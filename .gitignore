@@ -1,0 +1,15 @@
+# Runtime files
+digit-agents/.my-digit-*.txt
+digit-agents/.round-context.txt
+digit-agents/.counting-plan.txt
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
