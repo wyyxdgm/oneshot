@@ -1,0 +1,25 @@
+# Counting from 1 to 20 - Coordination Plan
+
+## Current Agent Locks
+- Agent 0: locked to "3"
+- Agent 1: locked to "4"
+- Agent 2: locked to "5"
+- Agent 3: locked to "7"
+- Agent 4: locked to "5"
+- Agent 5: locked to "6"
+- Agent 6: locked to "4"
+- Agent 7: locked to "6"
+- Agent 8: locked to "4"
+- Agent 9: locked to "4"
+
+## Target Sequence: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+
+## Strategy
+For each number in sequence:
+1. Parse the number into individual digits
+2. For each digit position, invoke agents sequentially (0-9)
+3. Each agent checks if their locked digit matches the needed digit
+4. First agent with matching digit outputs it, others PASS
+5. Record which agent provided each digit
+
+## Execution Tracking
